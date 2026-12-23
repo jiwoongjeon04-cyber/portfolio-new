@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiwoong Jeon — Graphic Design</title>
+  <meta name="description" content="Portfolio of Jiwoong Jeon, graphic design student at the School of Visual Arts, New York.">
+  <!-- FONT: Neue Haas Grotesk Display Pro (55 Roman, 75 Bold) from the Adobe Fonts
+       web project "Portfolio website". Allowed sites are set in that project. -->
+  <link rel="stylesheet" href="https://use.typekit.net/mph2rwv.css">
+  <link rel="stylesheet" href="style.css?v=70">
+  <link rel="preload" as="image" href="assets/logo-intro-frames.webp">
+</head>
+<body>
+
+  <!-- Intro: logo motion, then the site appears -->
+  <div id="intro" aria-hidden="true">
+    <canvas id="intro-logo" width="840" height="840"></canvas>
+    <button id="intro-skip" type="button">Skip</button>
+  </div>
+
+  <header class="site-header">
+    <a href="#/" class="brand" data-link>Jiwoong Jeon</a>
+    <nav class="nav">
+      <a href="#/works" data-link data-nav="works">Works</a>
+      <a href="#/personal" data-link data-nav="personal">Personal Works</a>
+      <a href="#/about" data-link data-nav="about">About</a>
+    </nav>
+  </header>
+
+  <!-- HOME: interactive floating works -->
+  <main id="view-home" class="view" data-view="home">
+    <div id="ring-title" aria-hidden="true">
+      <svg viewBox="78.66 38.3 85.36 142.73" fill="#231f20" focusable="false">
+        <path d="M161.02,102.82v58.74c0,2.88-.31,5.38-.92,7.47q-.91,3.15-3.14,5.26c-1.48,1.41-3.49,2.45-6.02,3.14q-3.79,1.03-9.64,1.03c-1.81,0-3.43-.14-4.88-.43v-12.68c.8.29,1.88.43,3.25.43,1.59,0,2.98-.31,4.18-.92,1.19-.61,1.78-1.97,1.78-4.06v-57.98H161.02Z"/>
+        <rect class="eye" x="145.63" y="88.72" width="15.39" height="5.43"/>
+        <rect x="81.66" y="81.47" width="15.39" height="12.68"/>
+        <path d="M127.32,66.86v54.56h-16.3v-54.29q0-9.95,3.44-15.77,5.82-9.84,21.01-9.84t20.37,7.96,5.18,21.72v1.8h-15.39v-1.8q-.21-9.05-1.99-12.72-1.77-3.68-7.59-3.68-5.77,0-7.62,4.02Q127.32,61.2,127.32,66.86Z"/>
+      </svg>
+    </div>
+    <div id="field" aria-label="Works, drag to explore">
+    </div>
+    <ol id="home-index" aria-label="Works"></ol>
+    <div id="hover-label" aria-hidden="true"></div>
+    <div class="home-hint">
+      <span>Drag / Scroll to explore</span>
+      <span class="dot">•</span>
+      <span>Pinch or + / − to gather and spread</span>
+      <span class="dot">•</span>
+      <span>Click a work to open</span>
+    </div>
+    <p class="home-updated" hidden>Updated <time></time></p>
+    <div id="zoom">
+      <button id="zoom-out" type="button" aria-label="Gather works">−</button>
+      <span class="bar"><i></i></span>
+      <button id="zoom-in" type="button" aria-label="Spread works">+</button>
+    </div>
+  </main>
+
+  <!-- WORKS: list view -->
+  <!-- WORKS: cover, title and category of each work -->
+  <main id="view-works" class="view" data-view="works" hidden>
+    <div id="works-grid" class="works-grid"></div>
+  </main>
+
+  <!-- ONE WORK: description and all its images -->
+  <main id="view-project" class="view" data-view="project" hidden>
+    <div class="works-wrap">
+      <div id="project"></div>
+      <aside class="works-index">
+        <a href="#/works" class="back">← All works</a>
+        <p class="label">Index</p>
+        <ol id="works-index-list"></ol>
+      </aside>
+    </div>
+  </main>
+
+  <!-- ABOUT -->
+  <!-- PERSONAL WORKS: drawings, paintings ... -->
+  <main id="view-personal" class="view" data-view="personal" hidden>
+    <div id="personal"></div>
+  </main>
+
+  <main id="view-about" class="view" data-view="about" hidden>
+    <div class="about-wrap">
+      <p class="about-bio">
+        Hi, I'm Jiwoong Jeon, a graphic design student at the School of Visual Arts with a background in fine art from Yewon School in Korea. Rather than staying within one category, I want to be a designer who can work flexibly across many design categories, bringing my own ideas and feeling to each one.
+      </p>
+
+      <div class="about-rows">
+        <div class="row">
+          <p class="label">Location</p>
+          <div><p>New York, NY, United States</p></div>
+        </div>
+        <div class="row">
+          <p class="label">Education</p>
+          <div>
+            <p>School of Visual Arts<br>BFA, Graphic Design<br><span class="muted">2023 – Present (Expected 2029)</span></p>
+            <p>Seoul Scholar International Art &amp; Design<br>High School<br><span class="muted">2020 – 2023</span></p>
+            <p>Yewon School<br>Arts Middle School, Fine Art<br><span class="muted">2018 – 2020</span></p>
+          </div>
+        </div>
+        <div class="row">
+          <p class="label">Experience</p>
+          <div>
+            <p>Republic of Korea Army<br>Assistant Drill Instructor<br><span class="muted">Sep 2024 – Mar 2026 · Mandatory military service, discharged as Sergeant</span></p>
+          </div>
+        </div>
+        <div class="row">
+          <p class="label">Skills</p>
+          <div><p>Figma<br>Adobe Illustrator<br>Adobe Photoshop<br>Adobe InDesign<br>Generative AI</p></div>
+        </div>
+        <div class="row">
+          <p class="label">Contact</p>
+          <div>
+            <p><a id="email-link" href="#" class="u">Email</a></p>
+            <p><a href="https://www.linkedin.com/in/jiwoong-jeon-b9b301260/" target="_blank" rel="noopener" class="u">LinkedIn ↗</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="cursor" aria-hidden="true"></div>
+
+  <div id="lightbox" hidden><button type="button" class="lb-close">Close</button><figure><img alt=""><figcaption></figcaption></figure></div>
+
+  <script src="works.js?v=72"></script>
+  <script src="personal.js?v=59"></script>
+  <script src="main.js?v=81"></script>
+</body>
+</html>
